@@ -17,6 +17,9 @@
 .card header p {
   font-size: 20px;
   font-weight: var(--text-weight);
+  padding: 0;
+  position: static;
+  margin-bottom: 24px;
 }
 
 .card header h3 {
